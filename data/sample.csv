@@ -1,0 +1,5 @@
+code;name;category;quantity;expected
+NB-01;Notebook;COMPUTER;12;OK:qty=12
+MN-01;Monitor;DISPLAY;7;OK:qty=7
+KB-01;Keyboard;PERIPHERAL;20;OK:qty=20
+XX-01;Broken;UNKNOWN;5;SKIP:category not found
